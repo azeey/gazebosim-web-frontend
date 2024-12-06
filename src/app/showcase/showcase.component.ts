@@ -7,6 +7,7 @@ import { MatButtonModule } from '@angular/material/button';
 import { SwiperModule } from 'swiper/angular';
 
 import SwiperCore, {FreeMode, Navigation, Thumbs, SwiperOptions} from 'swiper';
+import { RouterModule } from '@angular/router';
 SwiperCore.use([FreeMode, Navigation, Thumbs]);
 
 /**
@@ -23,6 +24,7 @@ SwiperCore.use([FreeMode, Navigation, Thumbs]);
     FlexLayoutModule,
     SwiperModule,
     MatCardModule,
+    RouterModule,
   ],
   encapsulation: ViewEncapsulation.None
 })

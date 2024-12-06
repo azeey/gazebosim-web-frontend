@@ -1,11 +1,11 @@
-<div fxLayout="column">
+<div class="flex flex-col">
   <div class='heading'>
     <h1>About Gazebo</h1>
   </div>
 
-  <div fxLayout="row" fxLayoutAlign='center'>
-    <aside fxFlex="4 1"></aside>
-    <div class="main" fxLayout="column" fxLayoutAlign='center' fxFlex="1 auto">
+  <div class="flex flex-row content-center">
+    <aside class="basis-full"></aside>
+    <div class="main flex flex-col content-center flex-auto">
       <p>
       Gazebo is a collection of open source software libraries designed to
       simplify development of high-performance applications. The primary
@@ -131,14 +131,11 @@
 
 
       <img src='assets/images/timeline.svg'>
-      <div fxFlex='auto' fxLayout.lt-md='column'
-           fxLayout.gt-sm='row'
-           fxLayoutAlign.lt-md='start center'
-           fxLayoutAlign.gt-sm='start center'>
+      <div class="flex-auto flex md:flex-col sm:flex-row content-center">
       </div>
 
       <h2>Terminology</h2>
-      <div fxLayout="column" fxLayoutAlign='start start'>
+      <div class="flex flex-col items-start content-start">
         <div class='term'>
           <h3>Gazebo</h3>
           <p>The complete Gazebo platform which includes software libraries and cloud services.</p>
@@ -159,6 +156,6 @@
         </div>
       </div>
     </div>
-    <aside fxFlex="4 auto"></aside>
+    <aside class="basis-full"></aside>
   </div>
 </div>

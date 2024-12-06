@@ -1,4 +1,4 @@
-<div fxLayout="column">
+<div class="flex flex-col">
 
   <div class='heading'>
     <h1>Showcase</h1>
@@ -6,17 +6,17 @@
     Enjoy a selection of highlights from Gazebo. Additional media can be found at our <a href="https://www.youtube.com/c/GazeboSim">Youtube channel</a>.
     </p>
   </div>
-  <div fxLayout="row" fxLayoutAlign='center' fxFill>
+  <div class="flex flex-row content-center m-0 w-full h-full min-w-full min-h-full">
 
-    <aside fxFlex="0 1 20%"></aside>
+    <aside class="basis-full max-w-[20%]"></aside>
 
-    <div fxLayout="column" fxLayoutAlign="center" fxFlex="1 auto">
+    <div class="flex flex-col content-center flex-auto">
       <!-- Project showcase -->
       <div class="section">
         <h1>Projects</h1>
 
-        <div fxLayout="row" fxLayoutAlign='center' fxLayoutGap="20px">
-          <mat-card>
+        <div class="flex flex-row content-center">
+          <mat-card class="mr-5">
             <a routerLink="/projects/maritime">
             <img mat-card-image src='assets/images/projects/sydney_regatta.png'>
             </a>
@@ -63,7 +63,7 @@
       <div class="section">
         <h1>Gallery</h1>
           <div class="gallery-container-outer">
-            <div class="gallery-container-inner" fxLayout="column" fxLayoutAlign="center center">
+            <div class="gallery-container-inner flex flex-col item-center content-center">
 
               <swiper *ngIf="galleryImages.length > 0"
                       [config]="mainConfig"
@@ -90,6 +90,7 @@
 
     </div>
 
-    <aside fxFlex="0 1 20%"></aside>
+    <aside class="basis-full max-w-[20%]"></aside>
   </div>
 </div>
+
