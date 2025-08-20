@@ -1,9 +1,7 @@
 import { Component, OnInit, ViewEncapsulation } from '@angular/core';
-import { FlexLayoutModule } from '@angular/flex-layout';
 import { CommonModule } from '@angular/common';
 import { Meta, SafeUrl, Title } from '@angular/platform-browser';
 import { MatCardModule } from '@angular/material/card';
-import { MatButtonModule } from '@angular/material/button';
 import { SwiperModule } from 'swiper/angular';
 
 import SwiperCore, {FreeMode, Navigation, Thumbs, SwiperOptions} from 'swiper';
@@ -21,7 +19,6 @@ SwiperCore.use([FreeMode, Navigation, Thumbs]);
   styleUrls: ['showcase.component.scss', './swiper.scss'],
   imports: [
     CommonModule,
-    FlexLayoutModule,
     SwiperModule,
     MatCardModule,
     RouterModule,

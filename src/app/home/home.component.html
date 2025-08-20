@@ -1,18 +1,14 @@
-<div fxLayout.gt-sm='row'
-     fxLayout.lt-md='column'
-     fxlayoutAlign.gt-sm='space-around center'
-     fxlayoutAlign.lt-md='center center' class="background">
+<div class="background flex
+     sm:flex-row sm:justify-around sm:item-center sm:content-center
+     md:flex-col md:justify-center md:item-center md:content-center">
 </div>
 
-<div fxLayoutGap='40px'
-     fxLayout.gt-sm='row'
-     fxLayout.lt-md='column'
-     fxlayoutAlign.gt-sm='space-around center'
-     fxlayoutAlign.lt-md='center center' class='hero lightgrey'>
+<div class="hero lightgrey flex
+     sm:flex-row sm:justify-around sm:item-center sm:content-center
+     md:flex-col md:justify-center md:item-center md:content-center">
 
-  <div fxFlex='auto' fxLayout='column'
-       fxLayoutAlign.lt-md='start end'
-       fxLayoutAlign.gt-sm='start end'>
+  <div class="mr-10 flex flex-auto flex-col
+       justify-start item-end content-end">
     <div>
       <h1>Simulate before you build</h1>
       <p>
