@@ -33,16 +33,21 @@ const routes: Routes = [
     component: MediaComponent,
   },
   {
-    path: 'projects/maritime',
-    component: MaritimeComponent,
+    path: 'projects',
+    children: [
+      {
+        path: 'maritime',
+        component: MaritimeComponent,
+      },
+      {
+        path: 'omniverse',
+        component: OmniverseComponent,
+      },
+    ]
   },
   {
     path: 'not-found',
     component: NotFoundComponent,
-  },
-  {
-    path: 'projects/omniverse',
-    component: OmniverseComponent,
   },
   {
     path: 'showcase',
